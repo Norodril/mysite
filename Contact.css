@@ -1,0 +1,49 @@
+/* Contact.css */
+
+/* Full page container */
+.contact-page {
+  width: 100%;
+  min-height: 100vh;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-family: 'Rubik', sans-serif;
+}
+
+/* Overlay box for contact info */
+.contact-info {
+  background-color: rgba(0, 0, 0, 0.5); /* semi-transparent overlay */
+  padding: 30px 40px;
+  border-radius: 15px;
+  text-align: center;
+  max-width: 600px;
+}
+
+.contact-info p {
+  font-size: 1.5rem;
+  margin: 20px 0;
+}
+
+.contact-info a {
+  color: #0ff;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.contact-info a:hover {
+  text-decoration: underline;
+  color: #fff;
+}
+
+/* Page header */
+.contact-page h1 {
+  font-size: 3rem;
+  margin-bottom: 40px;
+  text-shadow: 2px 2px 8px black;
+  font-family: 'Bitcount Grid Single', system-ui;
+}
